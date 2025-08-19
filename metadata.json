@@ -1,0 +1,5 @@
+{
+  "name": "Chapala Race 2025 Results",
+  "description": "An application to display and filter the detailed results for the Chapala Race 2025 cycling event held in San Gil, Colombia. Users can search by chip, name, category, or city for both individual and team results.",
+  "requestFramePermissions": []
+}
